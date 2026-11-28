@@ -1,0 +1,16 @@
+{
+  "name": "breakroom",
+  "version": "1.0.0",
+  "description": "Breakroom: team games for Zoom breaks. No login needed.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
