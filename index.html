@@ -686,7 +686,7 @@ const Net = (() => {
   const PEER = rid() + rid();
   let BY = store.get('br-uid'); if (!BY || !/^[a-z0-9]{6,40}$/.test(BY)){ BY = 'u' + rid() + rid(); store.set('br-uid', BY); }
   // On GitHub Pages the page is static, so connect to the game server hosted on Render.
-  const GAME_SERVER = 'wss://RENDER_HOST_PLACEHOLDER/ws';
+  const GAME_SERVER = 'wss://breakroom-games.onrender.com/ws';
   const URL_WS = /\.github\.io$/.test(location.hostname) ? GAME_SERVER : (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/ws';
   const rooms = new Map();
   let ws = null, open = false, everOpen = false, retry = 0, timer = null, queue = [], lastPong = 0, offSince = Date.now();
